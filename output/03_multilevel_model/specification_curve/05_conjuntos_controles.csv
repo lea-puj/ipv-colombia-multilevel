@@ -1,0 +1,58 @@
+controles,media,termino
+Estructurales,cm_cat_ethAfro,cat_ethAfro
+Estructurales,cm_cat_ethIndigena,cat_ethIndígena
+Estructurales,cm_cat_ethPalenq,cat_ethPalenq
+Estructurales,cm_cat_ethRaizal,cat_ethRaizal
+Estructurales,cm_cat_ethRom,cat_ethRom
+Estructurales,cm_urbanUrbano,urbanUrbano
+Estructurales,cm_age_c,age_c
+Estructurales,cm_w_qt2,w_qt2
+Estructurales,cm_w_qt3,w_qt3
+Estructurales,cm_w_qt4,w_qt4
+Estructurales,cm_w_qt5,w_qt5
+Estructurales,cm_h_eduPrim,h_eduPrim
+Estructurales,cm_h_eduSec,h_eduSec
+Estructurales,cm_h_eduSup,h_eduSup
+Estructurales y mediadores,cm_cat_ethAfro,cat_ethAfro
+Estructurales y mediadores,cm_cat_ethIndigena,cat_ethIndígena
+Estructurales y mediadores,cm_cat_ethPalenq,cat_ethPalenq
+Estructurales y mediadores,cm_cat_ethRaizal,cat_ethRaizal
+Estructurales y mediadores,cm_cat_ethRom,cat_ethRom
+Estructurales y mediadores,cm_urbanUrbano,urbanUrbano
+Estructurales y mediadores,cm_age_c,age_c
+Estructurales y mediadores,cm_w_qt2,w_qt2
+Estructurales y mediadores,cm_w_qt3,w_qt3
+Estructurales y mediadores,cm_w_qt4,w_qt4
+Estructurales y mediadores,cm_w_qt5,w_qt5
+Estructurales y mediadores,cm_h_eduPrim,h_eduPrim
+Estructurales y mediadores,cm_h_eduSec,h_eduSec
+Estructurales y mediadores,cm_h_eduSup,h_eduSup
+Estructurales y mediadores,cm_jobTrabaja,jobTrabaja
+Estructurales y mediadores,cm_marital_status_catOtro,marital_status_catOtro
+Estructurales y mediadores,cm_marital_status_catUnion_libre,marital_status_catUnión libre
+Estructurales y mediadores,cm_sons_daus_c,sons_daus_c
+Todos,cm_marital_status_catOtro,marital_status_catOtro
+Todos,cm_marital_status_catUnion_libre,marital_status_catUnión libre
+Todos,cm_age_c,age_c
+Todos,cm_cat_ethAfro,cat_ethAfro
+Todos,cm_cat_ethIndigena,cat_ethIndígena
+Todos,cm_cat_ethPalenq,cat_ethPalenq
+Todos,cm_cat_ethRaizal,cat_ethRaizal
+Todos,cm_cat_ethRom,cat_ethRom
+Todos,cm_sons_daus_c,sons_daus_c
+Todos,cm_urbanUrbano,urbanUrbano
+Todos,cm_w_qt2,w_qt2
+Todos,cm_w_qt3,w_qt3
+Todos,cm_w_qt4,w_qt4
+Todos,cm_w_qt5,w_qt5
+Todos,cm_h_eduPrim,h_eduPrim
+Todos,cm_h_eduSec,h_eduSec
+Todos,cm_h_eduSup,h_eduSup
+Todos,cm_jobTrabaja,jobTrabaja
+Todos,cm_viol_wtnSi,viol_wtnSí
+Todos,cm_age_uni_c,age_uni_c
+Todos,cm_urbanUrbano_age_uni_c,urbanUrbano:age_uni_c
+Todos,cm_w_qt2_part_lab_m_c,w_qt2:part_lab_m_c
+Todos,cm_w_qt3_part_lab_m_c,w_qt3:part_lab_m_c
+Todos,cm_w_qt4_part_lab_m_c,w_qt4:part_lab_m_c
+Todos,cm_w_qt5_part_lab_m_c,w_qt5:part_lab_m_c

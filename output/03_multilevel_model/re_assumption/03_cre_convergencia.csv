@@ -1,0 +1,5 @@
+modelo,codigo_convergencia,mensaje,hessiano_definido_positivo
+RE,0,relative convergence (4),TRUE
+CRE,0,relative convergence (4),TRUE
+RE_B,0,relative convergence (4),TRUE
+CRE_B,0,relative convergence (4),TRUE

@@ -1,0 +1,27 @@
+termino,media
+marital_status_catOtro,cm_marital_status_catOtro
+marital_status_catUnión libre,cm_marital_status_catUnion_libre
+age_c,cm_age_c
+cat_ethAfro,cm_cat_ethAfro
+cat_ethIndígena,cm_cat_ethIndigena
+cat_ethPalenq,cm_cat_ethPalenq
+cat_ethRaizal,cm_cat_ethRaizal
+cat_ethRom,cm_cat_ethRom
+sons_daus_c,cm_sons_daus_c
+urbanUrbano,cm_urbanUrbano
+w_qt2,cm_w_qt2
+w_qt3,cm_w_qt3
+w_qt4,cm_w_qt4
+w_qt5,cm_w_qt5
+h_eduPrim,cm_h_eduPrim
+h_eduSec,cm_h_eduSec
+h_eduSup,cm_h_eduSup
+jobTrabaja,cm_jobTrabaja
+viol_wtnSí,cm_viol_wtnSi
+age_uni_c,cm_age_uni_c
+decisionEs autónoma,cm_decisionEs_autonoma
+urbanUrbano:age_uni_c,cm_urbanUrbano_age_uni_c
+w_qt2:part_lab_m_c,cm_w_qt2_part_lab_m_c
+w_qt3:part_lab_m_c,cm_w_qt3_part_lab_m_c
+w_qt4:part_lab_m_c,cm_w_qt4_part_lab_m_c
+w_qt5:part_lab_m_c,cm_w_qt5_part_lab_m_c

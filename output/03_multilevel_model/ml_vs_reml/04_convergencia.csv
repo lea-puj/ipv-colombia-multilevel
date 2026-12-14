@@ -1,0 +1,5 @@
+modelo,mensaje
+glmer_nAGQ0,
+glmer_laplace,"Model failed to converge with max|grad| = 0.0495492 (tol = 0.002, component 1)"
+tmb_ml,convergencia = 0; Hessiano definido positivo = TRUE
+tmb_reml,convergencia = 0; Hessiano definido positivo = TRUE

@@ -1,0 +1,6 @@
+prueba,estadistico,gl,p_valor
+Razón de verosimilitud: RE frente a CRE-B,97.49303166291793,27,6.616879202571364e-10
+Wald: todas las medias y la interacción con la pendiente aleatoria,115.68467579735433,27,5.99205208519645e-13
+Wald: medias de las variables individuales,104.93593326812785,22,8.753658106443423e-13
+Wald: medias de las interacciones entre niveles,1.8378533567963082,4,0.7655500603973588
+Wald: autonomía x su media municipal,1.316975129692737,1,0.2511356426701635

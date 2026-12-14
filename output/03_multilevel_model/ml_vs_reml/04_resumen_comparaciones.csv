@@ -1,0 +1,4 @@
+comparacion,dif_max_abs_beta,parametro_dif_max_beta,cambio_max_ee_pct,parametro_cambio_max_ee,n_cambios_significancia,parametros_cambian_sig
+Laplace frente a nAGQ = 0 (glmer),0.008502157401262256,marital_status_catOtro,1.8667503388207773,decisionEs autónoma,0,
+glmmTMB frente a glmer (ambos ML con Laplace),0.010729530823927136,part_lab_m_c,0.3360983019245367,part_lab_m_c,0,
+REML aproximado frente a ML (glmmTMB),0.016283934813697498,part_lab_m_c,0.8818388550032807,lvl2_Q45_c,0,
